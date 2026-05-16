@@ -9,7 +9,7 @@ public class PaymentService {
         if(paymentType.equals("UPI")) {
             return "UPI Payment Success";
         }
-
+        System.out.println("Local Code");
         return "Payment Success";
     }
 }
